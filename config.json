@@ -1,0 +1,15 @@
+{
+  "office_phone": "+27 21 439 4232",
+  "general_email": "info@jbeconcepts.com",
+  "festive": {
+    "greeting": "Happy Festive Season",
+    "label": ["HOLIDAY", "CLOSING DATES"],
+    "dates": [
+      {"date": "Wed, 16 Dec", "status": "Closed (public holiday)"},
+      {"date": "Thu, 24 Dec", "status": "Closing early"},
+      {"date": "Mon, 28 Dec", "status": "Reopening"},
+      {"date": "Thu, 31 Dec", "status": "Closing early"},
+      {"date": "Wed, 6 Jan",  "status": "Reopening"}
+    ]
+  }
+}

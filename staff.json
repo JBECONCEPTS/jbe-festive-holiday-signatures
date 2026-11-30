@@ -1,0 +1,105 @@
+[
+  {
+    "name": "Amy Benjamin",
+    "title": "Marketing Co-ordinator",
+    "email": "marketing@jbeconcepts.com"
+  },
+  {
+    "name": "Angie Ganesh",
+    "title": "Financial Controller",
+    "email": "Angie@jbeconcepts.com"
+  },
+  {
+    "name": "Chelsea van Wyk",
+    "title": "Sales Administrator",
+    "email": "chelsea@jbeconcepts.com"
+  },
+  {
+    "name": "Cindy Linford",
+    "title": "Executive Sales Consultant",
+    "email": "cindy@jbeconcepts.com",
+    "mobile": "+27 81 859 9629"
+  },
+  {
+    "name": "Eunice Davis",
+    "title": "Sales Administrator",
+    "email": "eunice@jbeconcepts.com"
+  },
+  {
+    "name": "Gadija Isaacs",
+    "title": "Sales Administrator",
+    "email": "gadija@jbeconcepts.com"
+  },
+  {
+    "name": "Gordon",
+    "title": "Sales Representative",
+    "email": "gordon@jbeconcepts.com",
+    "mobile": "+27 82 551 4383"
+  },
+  {
+    "name": "Grant Kavnat",
+    "title": "Director",
+    "email": "grant@jbeconcepts.com",
+    "mobile": "+27 83 321 2877"
+  },
+  {
+    "name": "John Beukes",
+    "title": "Inventory Controller Assistant",
+    "email": "john@jbeconcepts.com"
+  },
+  {
+    "name": "Kauther Radien",
+    "title": "Sales Administrator",
+    "email": "sales1@jbeconcepts.com"
+  },
+  {
+    "name": "Muneer",
+    "title": "Sales Representative",
+    "email": "muneer@jbeconcepts.com",
+    "mobile": "+27 79 816 8851"
+  },
+  {
+    "name": "Nasreen Barnes",
+    "title": "Inventory Controller",
+    "email": "nasreen@jbeconcepts.com"
+  },
+  {
+    "name": "Nathan Sedres",
+    "title": "Operations Manager",
+    "email": "nathan@jbeconcepts.com",
+    "mobile": "+27 64 655 2115"
+  },
+  {
+    "name": "Roslyn Petrus",
+    "title": "Sales Administrator",
+    "email": "roslyn@jbeconcepts.com"
+  },
+  {
+    "name": "Stacey Kavnat",
+    "title": "Director",
+    "email": "stacey@jbeconcepts.com",
+    "mobile": "+27 82 467 2185"
+  },
+  {
+    "name": "Theo Louw",
+    "title": "Warehouse Manager",
+    "email": "warehouse@jbeconcepts.com",
+    "mobile": "+27 82 561 7968"
+  },
+  {
+    "name": "Vanessa Neethling",
+    "title": "Debtors Collections",
+    "email": "debtors@jbeconcepts.com"
+  },
+  {
+    "name": "Wisahl Adams",
+    "title": "Admin Assistant",
+    "email": "debtors@jbeconcepts.com"
+  },
+  {
+    "name": "Zainap Dramat",
+    "title": "Office Manager",
+    "email": "zainap@jbeconcepts.com",
+    "mobile": "+27 84 721 9505"
+  }
+]
